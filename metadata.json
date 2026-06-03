@@ -1,0 +1,6 @@
+{
+  "name": "Data Usage Tracker",
+  "description": "Real-time mobile cellular data consumption dashboard for Ugandan networks (MTN, Airtel, LycaMobile, UTCL) featuring daily bundle warnings, airtime swallow protection, usage simulation, and active alert notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
